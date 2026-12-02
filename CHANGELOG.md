@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/andresclua/pagefold/compare/pagefold-v0.4.1...pagefold-v0.4.2) (2026-12-02)
+
+
+### Documentation
+
+* 📚 Add ColorLetters to the showcase ([d4d1fb2](https://github.com/andresclua/pagefold/commit/d4d1fb2b3772ca94a146983c5ff2c00973b5bdb5))
+
 ## [0.4.1](https://github.com/andresclua/pagefold/compare/pagefold-v0.4.0...pagefold-v0.4.1) (2026-11-26)
 
 
