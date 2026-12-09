@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.2](https://github.com/andresclua/pagefold/compare/pagefold-v0.4.1...pagefold-v0.4.2) (2026-12-09)
+
+
+### Documentation
+
+* 📚 Add ColorLetters to the showcase ([d4d1fb2](https://github.com/andresclua/pagefold/commit/d4d1fb2b3772ca94a146983c5ff2c00973b5bdb5))
+* 📚 Add mugitu to the showcase ([711bcac](https://github.com/andresclua/pagefold/commit/711bcac977ac21a28e3a844a0ec304345a9585f5))
+* 📚 Fit the mugitu cover to the showcase card ([1189f11](https://github.com/andresclua/pagefold/commit/1189f111aa86f0a9cbda8b8ec817a11275c949f8))
+
 ## [0.4.1](https://github.com/andresclua/pagefold/compare/pagefold-v0.4.0...pagefold-v0.4.1) (2026-11-26)
 
 
